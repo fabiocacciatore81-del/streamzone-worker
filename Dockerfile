@@ -1,2 +1,3 @@
-FROM ghcr.io/everythingsuckz/tg-filestreambot:latest
+FROM sprtech/tg-filestreambot:latest
+
 
